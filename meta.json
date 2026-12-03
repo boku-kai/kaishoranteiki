@@ -1,0 +1,255 @@
+{
+ "id": "w269",
+ "repo": "kaishoranteiki",
+ "repository": "https://github.com/boku-kai/kaishoranteiki",
+ "title": "楷書蘭亭記",
+ "writer": "欧陽詢",
+ "script": "楷書",
+ "era": "唐",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/1102053",
+   "title": "欧陽詢書蘭亭",
+   "year": 1937,
+   "source": "https://dl.ndl.go.jp/pid/1102053",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1102053/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1102053/images/002.jpg",
+     "thumb": "ndl/1102053/thumbs/002.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/1102053/R0000002",
+     "width": 2193,
+     "height": 2686,
+     "rect": [
+      272,
+      346,
+      752,
+      2101
+     ]
+    },
+    {
+     "file": "ndl/1102053/images/003-1.jpg",
+     "thumb": "ndl/1102053/thumbs/003-1.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/1102053/R0000003",
+     "width": 2193,
+     "height": 2686,
+     "rect": [
+      1195,
+      320,
+      754,
+      2094
+     ]
+    },
+    {
+     "file": "ndl/1102053/images/003-2.jpg",
+     "thumb": "ndl/1102053/thumbs/003-2.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/1102053/R0000003",
+     "width": 2193,
+     "height": 2686,
+     "rect": [
+      237,
+      327,
+      754,
+      2097
+     ]
+    },
+    {
+     "file": "ndl/1102053/images/004-1.jpg",
+     "thumb": "ndl/1102053/thumbs/004-1.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/1102053/R0000004",
+     "width": 2193,
+     "height": 2686,
+     "rect": [
+      1211,
+      331,
+      752,
+      2099
+     ]
+    },
+    {
+     "file": "ndl/1102053/images/004-2.jpg",
+     "thumb": "ndl/1102053/thumbs/004-2.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/1102053/R0000004",
+     "width": 2193,
+     "height": 2686,
+     "rect": [
+      252,
+      336,
+      752,
+      2094
+     ]
+    },
+    {
+     "file": "ndl/1102053/images/005-1.jpg",
+     "thumb": "ndl/1102053/thumbs/005-1.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/1102053/R0000005",
+     "width": 2193,
+     "height": 2686,
+     "rect": [
+      1202,
+      338,
+      754,
+      2094
+     ]
+    },
+    {
+     "file": "ndl/1102053/images/005-2.jpg",
+     "thumb": "ndl/1102053/thumbs/005-2.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/1102053/R0000005",
+     "width": 2193,
+     "height": 2686,
+     "rect": [
+      250,
+      346,
+      754,
+      2097
+     ]
+    },
+    {
+     "file": "ndl/1102053/images/006-1.jpg",
+     "thumb": "ndl/1102053/thumbs/006-1.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/1102053/R0000006",
+     "width": 2193,
+     "height": 2686,
+     "rect": [
+      1232,
+      346,
+      752,
+      2099
+     ]
+    },
+    {
+     "file": "ndl/1102053/images/006-2.jpg",
+     "thumb": "ndl/1102053/thumbs/006-2.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/1102053/R0000006",
+     "width": 2193,
+     "height": 2686,
+     "rect": [
+      274,
+      362,
+      754,
+      2103
+     ]
+    },
+    {
+     "file": "ndl/1102053/images/007-1.jpg",
+     "thumb": "ndl/1102053/thumbs/007-1.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/1102053/R0000007",
+     "width": 2193,
+     "height": 2686,
+     "rect": [
+      1248,
+      373,
+      754,
+      2097
+     ]
+    },
+    {
+     "file": "ndl/1102053/images/007-2.jpg",
+     "thumb": "ndl/1102053/thumbs/007-2.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/1102053/R0000007",
+     "width": 2193,
+     "height": 2686,
+     "rect": [
+      294,
+      329,
+      752,
+      2101
+     ]
+    },
+    {
+     "file": "ndl/1102053/images/008-1.jpg",
+     "thumb": "ndl/1102053/thumbs/008-1.jpg",
+     "frame": 8,
+     "original": "https://dl.ndl.go.jp/api/iiif/1102053/R0000008",
+     "width": 2193,
+     "height": 2686,
+     "rect": [
+      1239,
+      342,
+      750,
+      2099
+     ]
+    },
+    {
+     "file": "ndl/1102053/images/008-2.jpg",
+     "thumb": "ndl/1102053/thumbs/008-2.jpg",
+     "frame": 8,
+     "original": "https://dl.ndl.go.jp/api/iiif/1102053/R0000008",
+     "width": 2193,
+     "height": 2686,
+     "rect": [
+      289,
+      344,
+      750,
+      2097
+     ]
+    },
+    {
+     "file": "ndl/1102053/images/009-1.jpg",
+     "thumb": "ndl/1102053/thumbs/009-1.jpg",
+     "frame": 9,
+     "original": "https://dl.ndl.go.jp/api/iiif/1102053/R0000009",
+     "width": 2193,
+     "height": 2686,
+     "rect": [
+      1232,
+      351,
+      754,
+      2092
+     ]
+    },
+    {
+     "file": "ndl/1102053/images/009-2.jpg",
+     "thumb": "ndl/1102053/thumbs/009-2.jpg",
+     "frame": 9,
+     "original": "https://dl.ndl.go.jp/api/iiif/1102053/R0000009",
+     "width": 2193,
+     "height": 2686,
+     "rect": [
+      351,
+      318,
+      752,
+      2099
+     ]
+    }
+   ]
+  }
+ ],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 319,
+  "books": [
+   {
+    "book": "楷書蘭亭記 (1937 年の複製)",
+    "year": "1937",
+    "source": "https://dl.ndl.go.jp/pid/1102053",
+    "holder": "国立国会図書館",
+    "count": 319,
+    "scripts": {
+     "楷書": 319
+    }
+   }
+  ]
+ }
+}
